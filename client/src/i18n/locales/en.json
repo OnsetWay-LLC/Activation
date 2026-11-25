@@ -1,0 +1,266 @@
+{
+  "brand": {
+    "name": "ONSET WAY",
+    "tagline": "Activation Center"
+  },
+  "common": {
+    "language": "Language",
+    "theme": {
+      "toDark": "Switch to dark mode",
+      "toLight": "Switch to light mode"
+    },
+    "changeLanguage": "Change language",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "audience": "Business owner"
+  },
+  "login": {
+    "title": "Welcome back",
+    "subtitle": "Sign in to manage your subscription.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "remember": "Keep me signed in",
+    "submit": "Sign in",
+    "noAccount": "New to Onset Way?",
+    "createAccount": "Create an account",
+    "errors": {
+      "invalid": "That email and password do not match.",
+      "unverified": "Confirm your email address first. Check your inbox for the link we sent.",
+      "throttled": "Too many attempts. Wait a minute and try again.",
+      "generic": "We could not sign you in. Please try again."
+    },
+    "forgot": "Forgot password?"
+  },
+  "register": {
+    "title": "Create your account",
+    "subtitle": "Tell us about you and your business.",
+    "sections": {
+      "you": "About you",
+      "salon": "Your business",
+      "security": "Password"
+    },
+    "name": "Your name",
+    "namePlaceholder": "First and last name",
+    "salonName": "Business name",
+    "salonNamePlaceholder": "The name your clients know",
+    "address": "Address",
+    "addressPlaceholder": "Street, area, city",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "phone": "Phone",
+    "phonePlaceholder": "With country code",
+    "password": "Password",
+    "passwordPlaceholder": "Choose a strong password",
+    "passwordConfirm": "Confirm password",
+    "passwordConfirmPlaceholder": "Type it again",
+    "submit": "Create account",
+    "haveAccount": "Already registered?",
+    "signIn": "Sign in",
+    "success": {
+      "title": "Check your email",
+      "body": "We sent a confirmation link to {{email}}. Open it to activate your account.",
+      "hint": "The link is valid for 24 hours. Look in your spam folder if it has not arrived.",
+      "backToLogin": "Back to sign in"
+    },
+    "errors": {
+      "emailTaken": "An account already uses this email.",
+      "mismatch": "The two passwords do not match.",
+      "throttled": "Too many attempts. Wait a minute and try again.",
+      "generic": "We could not create the account. Please try again."
+    }
+  },
+  "password": {
+    "length": "At least 8 characters",
+    "case": "Upper and lower case",
+    "number": "A number",
+    "symbol": "A symbol"
+  },
+  "validation": {
+    "required": "This field is required.",
+    "email": "Enter a valid email address.",
+    "passwordWeak": "Your password does not meet all the requirements."
+  },
+  "home": {
+    "signOut": "Sign out"
+  },
+  "plans": {
+    "title": "Choose your plan",
+    "subtitle": "Pick what fits your business today.",
+    "period": {
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly"
+    },
+    "per": {
+      "monthly": "per month",
+      "quarterly": "per quarter",
+      "yearly": "per year"
+    },
+    "perMonth": "{{amount}} / month",
+    "saves": "saves {{amount}}",
+    "users": "users",
+    "branches": "branches",
+    "each": "{{amount}} each",
+    "custom": "Custom sizing",
+    "choose": "Choose this plan",
+    "requestQuote": "Request a quote",
+    "quote": {
+      "users": "Users needed",
+      "branches": "Branches needed",
+      "submit": "Send request",
+      "cancel": "Cancel",
+      "warehouses": "Extra warehouses needed",
+      "warehousesHint": "Every plan includes one warehouse free. Leave empty if that is enough."
+    },
+    "done": {
+      "quoteTitle": "Request sent",
+      "quoteBody": "Our team will review it and reply by email.",
+      "back": "Back to plans"
+    },
+    "empty": "No plans are available right now.",
+    "error": "We could not load the plans.",
+    "retry": "Try again"
+  },
+  "payment": {
+    "title": "Complete your payment",
+    "subtitle": "Record how you paid. Our team confirms it and activates your account.",
+    "order": "Order #{{id}}",
+    "amountDue": "Amount due",
+    "method": {
+      "label": "Payment method",
+      "cash": "Cash",
+      "bank_transfer": "Bank transfer",
+      "cliq": "CliQ"
+    },
+    "reference": "Transaction reference",
+    "referencePlaceholder": "Reference number from your receipt",
+    "proof": "Payment proof",
+    "proofHint": "JPG, PNG or PDF · up to 5 MB",
+    "proofChoose": "Choose a file",
+    "proofRemove": "Remove",
+    "notes": "Notes",
+    "notesPlaceholder": "Anything our team should know",
+    "optional": "Optional",
+    "submit": "Submit payment",
+    "errors": {
+      "needsProof": "Add the reference number or the receipt so our team can confirm it.",
+      "tooLarge": "That file is larger than 5 MB.",
+      "badType": "Use a JPG, PNG or PDF file.",
+      "conflict": "This order is no longer awaiting payment.",
+      "generic": "We could not record the payment. Please try again."
+    },
+    "done": {
+      "title": "Payment recorded",
+      "body": "Our team will confirm it and activate your account. We will email you."
+    },
+    "backToPlans": "Back to plans",
+    "details": {
+      "title": "Where to pay",
+      "bank": "Bank",
+      "holder": "Account name",
+      "iban": "IBAN",
+      "account": "Account number",
+      "swift": "SWIFT",
+      "alias": "CliQ name",
+      "copy": "Copy",
+      "copied": "Copied",
+      "none": "Ask our team for the details before you transfer."
+    }
+  },
+  "forgot": {
+    "title": "Forgot your password?",
+    "subtitle": "Enter your email and we will send you a reset link.",
+    "submit": "Send reset link",
+    "back": "Back to sign in",
+    "sentTitle": "Check your email",
+    "sentBody": "If {{email}} has an account, a reset link is on its way.",
+    "sentHint": "The link is valid for {{minutes}} minutes and works once.",
+    "throttled": "Too many requests. Wait a minute and try again.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "reset": {
+    "title": "Choose a new password",
+    "subtitle": "Set a new password for {{email}}.",
+    "password": "New password",
+    "passwordPlaceholder": "Choose a strong password",
+    "confirm": "Confirm password",
+    "confirmPlaceholder": "Type it again",
+    "submit": "Save new password",
+    "doneTitle": "Password changed",
+    "doneBody": "You can sign in with your new password now.",
+    "invalidTitle": "This link is not valid",
+    "invalidBody": "Reset links expire and work only once. Ask for a new one.",
+    "requestNew": "Request a new link",
+    "errors": {
+      "invalid": "This reset link is invalid or expired.",
+      "mismatch": "The two passwords do not match.",
+      "throttled": "Too many attempts. Wait a minute and try again.",
+      "generic": "We could not change the password. Please try again."
+    }
+  },
+  "journey": {
+    "title": "Your business",
+    "enter": "Open {{product}}",
+    "refresh": "Refresh",
+    "entering": "Opening {{product}}…",
+    "enterFailed": "We could not open {{product}}. Try again in a moment.",
+    "plan": "Plan",
+    "amount": "Amount",
+    "order": "Order",
+    "method": "Payment method",
+    "stage": {
+      "choose_plan": {
+        "title": "Pick a plan",
+        "body": "Choose the plan that fits your business to get started.",
+        "action": "See the plans"
+      },
+      "quote_pending": {
+        "title": "Your quote is with us",
+        "body": "Our team is pricing your request and will email you.",
+        "action": "See the plans"
+      },
+      "awaiting_payment": {
+        "title": "Payment needed",
+        "body": "Your order is waiting for payment. Record how you paid and we will confirm it.",
+        "action": "Complete payment"
+      },
+      "payment_review": {
+        "title": "Checking your payment",
+        "body": "We received it and our team is confirming it. You will get an email.",
+        "action": ""
+      },
+      "payment_rejected": {
+        "title": "Payment not confirmed",
+        "body": "Our team could not confirm this payment. Record it again with the reference or receipt.",
+        "action": "Try again"
+      },
+      "awaiting_activation": {
+        "title": "Payment confirmed",
+        "body": "We are preparing your activation link. It will arrive by email shortly.",
+        "action": ""
+      },
+      "activation_sent": {
+        "title": "Activation link sent",
+        "body": "Open the link we emailed you to finish setting up your account.",
+        "action": ""
+      },
+      "activating": {
+        "title": "Setting up your account",
+        "body": "This takes a minute. The page updates on its own.",
+        "action": ""
+      },
+      "activation_failed": {
+        "title": "Setup did not finish",
+        "body": "Something went wrong while creating your account. Our team has been notified.",
+        "action": ""
+      },
+      "ready": {
+        "title": "Your account is ready",
+        "body": "Everything is set up. Open {{product}} to start.",
+        "action": ""
+      }
+    }
+  }
+}

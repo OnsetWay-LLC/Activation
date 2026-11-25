@@ -1,0 +1,266 @@
+{
+  "brand": {
+    "name": "ONSET WAY",
+    "tagline": "Expérience salon"
+  },
+  "common": {
+    "language": "Langue",
+    "theme": {
+      "toDark": "Passer au mode sombre",
+      "toLight": "Passer au mode clair"
+    },
+    "changeLanguage": "Changer de langue",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "audience": "Propriétaire de salon"
+  },
+  "login": {
+    "title": "Bon retour",
+    "subtitle": "Connectez-vous pour gérer votre salon.",
+    "email": "E-mail",
+    "emailPlaceholder": "vous@exemple.com",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Saisissez votre mot de passe",
+    "remember": "Rester connecté",
+    "submit": "Se connecter",
+    "noAccount": "Nouveau sur Onset Way ?",
+    "createAccount": "Créer un compte",
+    "errors": {
+      "invalid": "L'e-mail et le mot de passe ne correspondent pas.",
+      "unverified": "Confirmez d'abord votre adresse e-mail. Le lien se trouve dans votre boîte de réception.",
+      "throttled": "Trop de tentatives. Patientez une minute puis réessayez.",
+      "generic": "Connexion impossible. Veuillez réessayer."
+    },
+    "forgot": "Mot de passe oublié ?"
+  },
+  "register": {
+    "title": "Créez votre compte",
+    "subtitle": "Parlez-nous de vous et de votre salon.",
+    "sections": {
+      "you": "À propos de vous",
+      "salon": "Votre salon",
+      "security": "Mot de passe"
+    },
+    "name": "Votre nom",
+    "namePlaceholder": "Prénom et nom",
+    "salonName": "Nom du salon",
+    "salonNamePlaceholder": "Le nom que votre clientèle connaît",
+    "address": "Adresse",
+    "addressPlaceholder": "Rue, quartier, ville",
+    "email": "E-mail",
+    "emailPlaceholder": "vous@exemple.com",
+    "phone": "Téléphone",
+    "phonePlaceholder": "Avec l'indicatif",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Choisissez un mot de passe solide",
+    "passwordConfirm": "Confirmer le mot de passe",
+    "passwordConfirmPlaceholder": "Saisissez-le à nouveau",
+    "submit": "Créer le compte",
+    "haveAccount": "Déjà inscrit ?",
+    "signIn": "Se connecter",
+    "success": {
+      "title": "Consultez vos e-mails",
+      "body": "Nous avons envoyé un lien de confirmation à {{email}}. Ouvrez-le pour activer votre compte.",
+      "hint": "Le lien est valable 24 heures. Regardez dans les indésirables s'il n'arrive pas.",
+      "backToLogin": "Retour à la connexion"
+    },
+    "errors": {
+      "emailTaken": "Un compte utilise déjà cette adresse e-mail.",
+      "mismatch": "Les deux mots de passe ne correspondent pas.",
+      "throttled": "Trop de tentatives. Patientez une minute puis réessayez.",
+      "generic": "Impossible de créer le compte. Veuillez réessayer."
+    }
+  },
+  "password": {
+    "length": "Au moins 8 caractères",
+    "case": "Majuscules et minuscules",
+    "number": "Un chiffre",
+    "symbol": "Un symbole"
+  },
+  "validation": {
+    "required": "Ce champ est obligatoire.",
+    "email": "Saisissez une adresse e-mail valide.",
+    "passwordWeak": "Votre mot de passe ne respecte pas toutes les conditions."
+  },
+  "home": {
+    "signOut": "Se déconnecter"
+  },
+  "plans": {
+    "title": "Choisissez votre formule",
+    "subtitle": "Choisissez ce qui convient à votre salon.",
+    "period": {
+      "monthly": "Mensuel",
+      "quarterly": "Trimestriel",
+      "yearly": "Annuel"
+    },
+    "per": {
+      "monthly": "par mois",
+      "quarterly": "par trimestre",
+      "yearly": "par an"
+    },
+    "perMonth": "{{amount}} / mois",
+    "saves": "économise {{amount}}",
+    "users": "utilisateurs",
+    "branches": "salons",
+    "each": "{{amount}} chacun",
+    "custom": "Dimensionnement sur mesure",
+    "choose": "Choisir cette formule",
+    "requestQuote": "Demander un devis",
+    "quote": {
+      "users": "Utilisateurs nécessaires",
+      "branches": "Salons nécessaires",
+      "submit": "Envoyer la demande",
+      "cancel": "Annuler",
+      "warehouses": "Entrepôts supplémentaires nécessaires",
+      "warehousesHint": "Chaque salon inclut un entrepôt gratuit. Laissez vide si cela suffit."
+    },
+    "done": {
+      "quoteTitle": "Demande envoyée",
+      "quoteBody": "Notre équipe va l’examiner et vous répondre par e-mail.",
+      "back": "Retour aux formules"
+    },
+    "empty": "Aucune formule disponible pour le moment.",
+    "error": "Impossible de charger les formules.",
+    "retry": "Réessayer"
+  },
+  "payment": {
+    "title": "Finalisez votre paiement",
+    "subtitle": "Indiquez comment vous avez payé. Notre équipe confirme et active votre salon.",
+    "order": "Commande n° {{id}}",
+    "amountDue": "Montant dû",
+    "method": {
+      "label": "Moyen de paiement",
+      "cash": "Espèces",
+      "bank_transfer": "Virement bancaire",
+      "cliq": "CliQ"
+    },
+    "reference": "Référence de la transaction",
+    "referencePlaceholder": "Numéro de référence de votre reçu",
+    "proof": "Justificatif de paiement",
+    "proofHint": "JPG, PNG ou PDF · jusqu’à 5 Mo",
+    "proofChoose": "Choisir un fichier",
+    "proofRemove": "Retirer",
+    "notes": "Remarques",
+    "notesPlaceholder": "Ce que notre équipe devrait savoir",
+    "optional": "Facultatif",
+    "submit": "Envoyer le paiement",
+    "errors": {
+      "needsProof": "Ajoutez le numéro de référence ou le reçu pour que notre équipe puisse confirmer.",
+      "tooLarge": "Ce fichier dépasse 5 Mo.",
+      "badType": "Utilisez un fichier JPG, PNG ou PDF.",
+      "conflict": "Cette commande n’attend plus de paiement.",
+      "generic": "Nous n’avons pas pu enregistrer le paiement. Veuillez réessayer."
+    },
+    "done": {
+      "title": "Paiement enregistré",
+      "body": "Notre équipe va le confirmer et activer votre salon. Vous recevrez un e-mail."
+    },
+    "backToPlans": "Retour aux formules",
+    "details": {
+      "title": "Où payer",
+      "bank": "Banque",
+      "holder": "Titulaire du compte",
+      "iban": "IBAN",
+      "account": "Numéro de compte",
+      "swift": "SWIFT",
+      "alias": "Nom CliQ",
+      "copy": "Copier",
+      "copied": "Copié",
+      "none": "Demandez les coordonnées à notre équipe avant de virer."
+    }
+  },
+  "forgot": {
+    "title": "Mot de passe oublié ?",
+    "subtitle": "Saisissez votre e-mail et nous vous enverrons un lien.",
+    "submit": "Envoyer le lien",
+    "back": "Retour à la connexion",
+    "sentTitle": "Consultez vos e-mails",
+    "sentBody": "Si {{email}} a un compte, le lien est en route.",
+    "sentHint": "Le lien est valable {{minutes}} minutes et ne sert qu une fois.",
+    "throttled": "Trop de demandes. Patientez une minute.",
+    "generic": "Une erreur est survenue. Veuillez réessayer."
+  },
+  "reset": {
+    "title": "Choisissez un nouveau mot de passe",
+    "subtitle": "Définissez un nouveau mot de passe pour {{email}}.",
+    "password": "Nouveau mot de passe",
+    "passwordPlaceholder": "Choisissez un mot de passe solide",
+    "confirm": "Confirmer le mot de passe",
+    "confirmPlaceholder": "Saisissez-le à nouveau",
+    "submit": "Enregistrer le mot de passe",
+    "doneTitle": "Mot de passe modifié",
+    "doneBody": "Vous pouvez vous connecter avec le nouveau mot de passe.",
+    "invalidTitle": "Ce lien n est pas valide",
+    "invalidBody": "Les liens expirent et ne servent qu une fois. Demandez-en un nouveau.",
+    "requestNew": "Demander un nouveau lien",
+    "errors": {
+      "invalid": "Ce lien est invalide ou expiré.",
+      "mismatch": "Les deux mots de passe ne correspondent pas.",
+      "throttled": "Trop de tentatives. Patientez une minute.",
+      "generic": "Impossible de changer le mot de passe. Veuillez réessayer."
+    }
+  },
+  "journey": {
+    "title": "Votre salon",
+    "enter": "Entrer dans mon salon",
+    "refresh": "Actualiser",
+    "entering": "Ouverture de votre salon…",
+    "enterFailed": "Impossible d'ouvrir votre salon. Réessayez dans un instant.",
+    "plan": "Formule",
+    "amount": "Montant",
+    "order": "Commande",
+    "method": "Moyen de paiement",
+    "stage": {
+      "choose_plan": {
+        "title": "Choisissez une formule",
+        "body": "Choisissez la formule qui convient à votre salon pour commencer.",
+        "action": "Voir les formules"
+      },
+      "quote_pending": {
+        "title": "Nous avons votre demande",
+        "body": "Notre équipe la chiffre et vous répondra par e-mail.",
+        "action": "Voir les formules"
+      },
+      "awaiting_payment": {
+        "title": "Paiement en attente",
+        "body": "Votre commande attend le paiement. Indiquez comment vous avez payé.",
+        "action": "Finaliser le paiement"
+      },
+      "payment_review": {
+        "title": "Vérification du paiement",
+        "body": "Nous l'avons reçu et notre équipe le confirme. Vous recevrez un e-mail.",
+        "action": ""
+      },
+      "payment_rejected": {
+        "title": "Paiement non confirmé",
+        "body": "Notre équipe n'a pas pu le confirmer. Enregistrez-le à nouveau avec la référence ou le reçu.",
+        "action": "Réessayer"
+      },
+      "awaiting_activation": {
+        "title": "Paiement confirmé",
+        "body": "Nous préparons votre lien d'activation. Il arrivera par e-mail sous peu.",
+        "action": ""
+      },
+      "activation_sent": {
+        "title": "Lien d'activation envoyé",
+        "body": "Ouvrez le lien envoyé par e-mail pour finaliser votre salon.",
+        "action": ""
+      },
+      "activating": {
+        "title": "Préparation de votre salon",
+        "body": "Cela prend une minute. La page se met à jour toute seule.",
+        "action": ""
+      },
+      "activation_failed": {
+        "title": "La préparation n'a pas abouti",
+        "body": "Un problème est survenu lors de la création de votre salon. Notre équipe est prévenue.",
+        "action": ""
+      },
+      "ready": {
+        "title": "Votre salon est prêt",
+        "body": "Tout est en place. Ouvrez votre salon pour commencer.",
+        "action": ""
+      }
+    }
+  }
+}

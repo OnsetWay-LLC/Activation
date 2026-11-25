@@ -1,0 +1,266 @@
+{
+  "brand": {
+    "name": "ONSET WAY",
+    "tagline": "Salon Deneyimi"
+  },
+  "common": {
+    "language": "Dil",
+    "theme": {
+      "toDark": "Koyu moda geç",
+      "toLight": "Açık moda geç"
+    },
+    "changeLanguage": "Dili değiştir",
+    "showPassword": "Parolayı göster",
+    "hidePassword": "Parolayı gizle",
+    "audience": "Salon sahibi"
+  },
+  "login": {
+    "title": "Tekrar hoş geldiniz",
+    "subtitle": "Salonunuzu yönetmek için giriş yapın.",
+    "email": "E-posta",
+    "emailPlaceholder": "siz@ornek.com",
+    "password": "Parola",
+    "passwordPlaceholder": "Parolanızı girin",
+    "remember": "Oturumum açık kalsın",
+    "submit": "Giriş yap",
+    "noAccount": "Onset Way'de yeni misiniz?",
+    "createAccount": "Hesap oluştur",
+    "errors": {
+      "invalid": "E-posta ve parola eşleşmiyor.",
+      "unverified": "Önce e-posta adresinizi doğrulayın. Bağlantı gelen kutunuzda.",
+      "throttled": "Çok fazla deneme. Bir dakika bekleyip tekrar deneyin.",
+      "generic": "Giriş yapılamadı. Lütfen tekrar deneyin."
+    },
+    "forgot": "Parolanızı mı unuttunuz?"
+  },
+  "register": {
+    "title": "Hesabınızı oluşturun",
+    "subtitle": "Bize kendinizden ve salonunuzdan bahsedin.",
+    "sections": {
+      "you": "Sizin hakkınızda",
+      "salon": "Salonunuz",
+      "security": "Parola"
+    },
+    "name": "Adınız",
+    "namePlaceholder": "Ad ve soyad",
+    "salonName": "Salon adı",
+    "salonNamePlaceholder": "Müşterilerinizin bildiği ad",
+    "address": "Adres",
+    "addressPlaceholder": "Sokak, semt, şehir",
+    "email": "E-posta",
+    "emailPlaceholder": "siz@ornek.com",
+    "phone": "Telefon",
+    "phonePlaceholder": "Ülke koduyla",
+    "password": "Parola",
+    "passwordPlaceholder": "Güçlü bir parola seçin",
+    "passwordConfirm": "Parolayı doğrulayın",
+    "passwordConfirmPlaceholder": "Tekrar yazın",
+    "submit": "Hesap oluştur",
+    "haveAccount": "Zaten kayıtlı mısınız?",
+    "signIn": "Giriş yap",
+    "success": {
+      "title": "E-postanızı kontrol edin",
+      "body": "{{email}} adresine bir doğrulama bağlantısı gönderdik. Hesabınızı etkinleştirmek için açın.",
+      "hint": "Bağlantı 24 saat geçerlidir. Ulaşmadıysa spam klasörüne bakın.",
+      "backToLogin": "Girişe dön"
+    },
+    "errors": {
+      "emailTaken": "Bu e-posta adresiyle bir hesap zaten var.",
+      "mismatch": "İki parola eşleşmiyor.",
+      "throttled": "Çok fazla deneme. Bir dakika bekleyip tekrar deneyin.",
+      "generic": "Hesap oluşturulamadı. Lütfen tekrar deneyin."
+    }
+  },
+  "password": {
+    "length": "En az 8 karakter",
+    "case": "Büyük ve küçük harf",
+    "number": "Bir rakam",
+    "symbol": "Bir sembol"
+  },
+  "validation": {
+    "required": "Bu alan zorunludur.",
+    "email": "Geçerli bir e-posta adresi girin.",
+    "passwordWeak": "Parolanız tüm koşulları karşılamıyor."
+  },
+  "home": {
+    "signOut": "Çıkış yap"
+  },
+  "plans": {
+    "title": "Planınızı seçin",
+    "subtitle": "Salonunuza bugün uyanı seçin.",
+    "period": {
+      "monthly": "Aylık",
+      "quarterly": "Üç aylık",
+      "yearly": "Yıllık"
+    },
+    "per": {
+      "monthly": "ayda",
+      "quarterly": "üç ayda",
+      "yearly": "yılda"
+    },
+    "perMonth": "{{amount}} / ay",
+    "saves": "{{amount}} tasarruf",
+    "users": "kullanıcı",
+    "branches": "şube",
+    "each": "her biri {{amount}}",
+    "custom": "Özel ölçek",
+    "choose": "Bu planı seç",
+    "requestQuote": "Teklif iste",
+    "quote": {
+      "users": "Gerekli kullanıcı",
+      "branches": "Gerekli şube",
+      "submit": "Talebi gönder",
+      "cancel": "Vazgeç",
+      "warehouses": "Gereken ek depolar",
+      "warehousesHint": "Her salon bir depoyu ücretsiz içerir. Yeterliyse boş bırakın."
+    },
+    "done": {
+      "quoteTitle": "Talep gönderildi",
+      "quoteBody": "Ekibimiz inceleyip e-posta ile dönecek.",
+      "back": "Planlara dön"
+    },
+    "empty": "Şu anda uygun plan yok.",
+    "error": "Planlar yüklenemedi.",
+    "retry": "Tekrar dene"
+  },
+  "payment": {
+    "title": "Ödemenizi tamamlayın",
+    "subtitle": "Nasıl ödediğinizi kaydedin. Ekibimiz onaylayıp salonunuzu etkinleştirir.",
+    "order": "Sipariş #{{id}}",
+    "amountDue": "Ödenecek tutar",
+    "method": {
+      "label": "Ödeme yöntemi",
+      "cash": "Nakit",
+      "bank_transfer": "Banka havalesi",
+      "cliq": "CliQ"
+    },
+    "reference": "İşlem referansı",
+    "referencePlaceholder": "Dekontunuzdaki referans numarası",
+    "proof": "Ödeme belgesi",
+    "proofHint": "JPG, PNG veya PDF · en fazla 5 MB",
+    "proofChoose": "Dosya seç",
+    "proofRemove": "Kaldır",
+    "notes": "Notlar",
+    "notesPlaceholder": "Ekibimizin bilmesi gereken bir şey",
+    "optional": "İsteğe bağlı",
+    "submit": "Ödemeyi gönder",
+    "errors": {
+      "needsProof": "Ekibimizin onaylayabilmesi için referans numarasını veya dekontu ekleyin.",
+      "tooLarge": "Bu dosya 5 MB’tan büyük.",
+      "badType": "JPG, PNG veya PDF dosyası kullanın.",
+      "conflict": "Bu sipariş artık ödeme beklemiyor.",
+      "generic": "Ödeme kaydedilemedi. Lütfen tekrar deneyin."
+    },
+    "done": {
+      "title": "Ödeme kaydedildi",
+      "body": "Ekibimiz onaylayıp salonunuzu etkinleştirecek. Size e-posta göndereceğiz."
+    },
+    "backToPlans": "Planlara dön",
+    "details": {
+      "title": "Nereye ödenir",
+      "bank": "Banka",
+      "holder": "Hesap sahibi",
+      "iban": "IBAN",
+      "account": "Hesap numarası",
+      "swift": "SWIFT",
+      "alias": "CliQ adı",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı",
+      "none": "Havale etmeden önce bilgileri ekibimizden isteyin."
+    }
+  },
+  "forgot": {
+    "title": "Parolanızı mı unuttunuz?",
+    "subtitle": "E-postanızı girin, size bir bağlantı gönderelim.",
+    "submit": "Bağlantı gönder",
+    "back": "Girişe dön",
+    "sentTitle": "E-postanızı kontrol edin",
+    "sentBody": "{{email}} için hesap varsa bağlantı yolda.",
+    "sentHint": "Bağlantı {{minutes}} dakika geçerlidir ve bir kez çalışır.",
+    "throttled": "Çok fazla istek. Bir dakika bekleyin.",
+    "generic": "Bir şeyler ters gitti. Tekrar deneyin."
+  },
+  "reset": {
+    "title": "Yeni parola seçin",
+    "subtitle": "{{email}} için yeni bir parola belirleyin.",
+    "password": "Yeni parola",
+    "passwordPlaceholder": "Güçlü bir parola seçin",
+    "confirm": "Parolayı doğrulayın",
+    "confirmPlaceholder": "Tekrar yazın",
+    "submit": "Parolayı kaydet",
+    "doneTitle": "Parola değişti",
+    "doneBody": "Artık yeni parolanızla giriş yapabilirsiniz.",
+    "invalidTitle": "Bu bağlantı geçerli değil",
+    "invalidBody": "Bağlantılar süresi dolar ve bir kez çalışır. Yeni bir tane isteyin.",
+    "requestNew": "Yeni bağlantı iste",
+    "errors": {
+      "invalid": "Bu bağlantı geçersiz veya süresi dolmuş.",
+      "mismatch": "İki parola eşleşmiyor.",
+      "throttled": "Çok fazla deneme. Bir dakika bekleyin.",
+      "generic": "Parola değiştirilemedi. Tekrar deneyin."
+    }
+  },
+  "journey": {
+    "title": "Salonunuz",
+    "enter": "Salonuma gir",
+    "refresh": "Yenile",
+    "entering": "Salonunuz açılıyor…",
+    "enterFailed": "Salonunuz açılamadı. Birazdan tekrar deneyin.",
+    "plan": "Plan",
+    "amount": "Tutar",
+    "order": "Sipariş",
+    "method": "Ödeme yöntemi",
+    "stage": {
+      "choose_plan": {
+        "title": "Bir plan seçin",
+        "body": "Başlamak için salonunuza uyan planı seçin.",
+        "action": "Planları gör"
+      },
+      "quote_pending": {
+        "title": "Talebiniz bizde",
+        "body": "Ekibimiz fiyatlandırıyor ve e-posta ile dönecek.",
+        "action": "Planları gör"
+      },
+      "awaiting_payment": {
+        "title": "Ödeme bekleniyor",
+        "body": "Siparişiniz ödeme bekliyor. Nasıl ödediğinizi kaydedin, onaylayalım.",
+        "action": "Ödemeyi tamamla"
+      },
+      "payment_review": {
+        "title": "Ödemeniz inceleniyor",
+        "body": "Aldık, ekibimiz onaylıyor. Size e-posta göndereceğiz.",
+        "action": ""
+      },
+      "payment_rejected": {
+        "title": "Ödeme onaylanmadı",
+        "body": "Ekibimiz bu ödemeyi onaylayamadı. Referans veya dekontla tekrar kaydedin.",
+        "action": "Tekrar dene"
+      },
+      "awaiting_activation": {
+        "title": "Ödeme onaylandı",
+        "body": "Etkinleştirme bağlantınızı hazırlıyoruz. Yakında e-posta ile gelecek.",
+        "action": ""
+      },
+      "activation_sent": {
+        "title": "Etkinleştirme bağlantısı gönderildi",
+        "body": "Salonunuzu tamamlamak için e-postadaki bağlantıyı açın.",
+        "action": ""
+      },
+      "activating": {
+        "title": "Salonunuz hazırlanıyor",
+        "body": "Bir dakika sürer. Sayfa kendiliğinden güncellenir.",
+        "action": ""
+      },
+      "activation_failed": {
+        "title": "Kurulum tamamlanmadı",
+        "body": "Salonunuz oluşturulurken bir sorun oldu. Ekibimiz bilgilendirildi.",
+        "action": ""
+      },
+      "ready": {
+        "title": "Salonunuz hazır",
+        "body": "Her şey hazır. Başlamak için salonunuzu açın.",
+        "action": ""
+      }
+    }
+  }
+}

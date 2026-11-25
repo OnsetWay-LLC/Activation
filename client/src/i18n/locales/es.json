@@ -1,0 +1,266 @@
+{
+  "brand": {
+    "name": "ONSET WAY",
+    "tagline": "Experiencia de salón"
+  },
+  "common": {
+    "language": "Idioma",
+    "theme": {
+      "toDark": "Cambiar al modo oscuro",
+      "toLight": "Cambiar al modo claro"
+    },
+    "changeLanguage": "Cambiar idioma",
+    "showPassword": "Mostrar contraseña",
+    "hidePassword": "Ocultar contraseña",
+    "audience": "Titular del salón"
+  },
+  "login": {
+    "title": "Bienvenido de nuevo",
+    "subtitle": "Inicia sesión para gestionar tu salón.",
+    "email": "Correo electrónico",
+    "emailPlaceholder": "tu@ejemplo.com",
+    "password": "Contraseña",
+    "passwordPlaceholder": "Escribe tu contraseña",
+    "remember": "Mantener la sesión iniciada",
+    "submit": "Iniciar sesión",
+    "noAccount": "¿Eres nuevo en Onset Way?",
+    "createAccount": "Crear una cuenta",
+    "errors": {
+      "invalid": "El correo y la contraseña no coinciden.",
+      "unverified": "Confirma primero tu correo electrónico. Encontrarás el enlace en tu bandeja de entrada.",
+      "throttled": "Demasiados intentos. Espera un minuto e inténtalo de nuevo.",
+      "generic": "No pudimos iniciar tu sesión. Inténtalo de nuevo."
+    },
+    "forgot": "¿Olvidaste la contraseña?"
+  },
+  "register": {
+    "title": "Crea tu cuenta",
+    "subtitle": "Cuéntanos sobre ti y tu salón.",
+    "sections": {
+      "you": "Sobre ti",
+      "salon": "Tu salón",
+      "security": "Contraseña"
+    },
+    "name": "Tu nombre",
+    "namePlaceholder": "Nombre y apellidos",
+    "salonName": "Nombre del salón",
+    "salonNamePlaceholder": "El nombre que conoce tu clientela",
+    "address": "Dirección",
+    "addressPlaceholder": "Calle, zona, ciudad",
+    "email": "Correo electrónico",
+    "emailPlaceholder": "tu@ejemplo.com",
+    "phone": "Teléfono",
+    "phonePlaceholder": "Con código de país",
+    "password": "Contraseña",
+    "passwordPlaceholder": "Elige una contraseña segura",
+    "passwordConfirm": "Confirmar contraseña",
+    "passwordConfirmPlaceholder": "Escríbela otra vez",
+    "submit": "Crear cuenta",
+    "haveAccount": "¿Ya tienes cuenta?",
+    "signIn": "Iniciar sesión",
+    "success": {
+      "title": "Revisa tu correo",
+      "body": "Enviamos un enlace de confirmación a {{email}}. Ábrelo para activar tu cuenta.",
+      "hint": "El enlace es válido durante 24 horas. Mira en la carpeta de spam si no llega.",
+      "backToLogin": "Volver a iniciar sesión"
+    },
+    "errors": {
+      "emailTaken": "Ya existe una cuenta con este correo electrónico.",
+      "mismatch": "Las dos contraseñas no coinciden.",
+      "throttled": "Demasiados intentos. Espera un minuto e inténtalo de nuevo.",
+      "generic": "No pudimos crear la cuenta. Inténtalo de nuevo."
+    }
+  },
+  "password": {
+    "length": "Al menos 8 caracteres",
+    "case": "Mayúsculas y minúsculas",
+    "number": "Un número",
+    "symbol": "Un símbolo"
+  },
+  "validation": {
+    "required": "Este campo es obligatorio.",
+    "email": "Introduce un correo electrónico válido.",
+    "passwordWeak": "Tu contraseña no cumple todos los requisitos."
+  },
+  "home": {
+    "signOut": "Cerrar sesión"
+  },
+  "plans": {
+    "title": "Elige tu plan",
+    "subtitle": "Elige lo que encaja con tu salón hoy.",
+    "period": {
+      "monthly": "Mensual",
+      "quarterly": "Trimestral",
+      "yearly": "Anual"
+    },
+    "per": {
+      "monthly": "al mes",
+      "quarterly": "por trimestre",
+      "yearly": "al año"
+    },
+    "perMonth": "{{amount}} / mes",
+    "saves": "ahorras {{amount}}",
+    "users": "usuarios",
+    "branches": "sucursales",
+    "each": "{{amount}} cada uno",
+    "custom": "Tamaño a medida",
+    "choose": "Elegir este plan",
+    "requestQuote": "Solicitar presupuesto",
+    "quote": {
+      "users": "Usuarios necesarios",
+      "branches": "Sucursales necesarias",
+      "submit": "Enviar solicitud",
+      "cancel": "Cancelar",
+      "warehouses": "Almacenes adicionales necesarios",
+      "warehousesHint": "Cada salón incluye un almacén gratis. Déjalo vacío si es suficiente."
+    },
+    "done": {
+      "quoteTitle": "Solicitud enviada",
+      "quoteBody": "Nuestro equipo la revisará y responderá por correo.",
+      "back": "Volver a los planes"
+    },
+    "empty": "No hay planes disponibles ahora mismo.",
+    "error": "No pudimos cargar los planes.",
+    "retry": "Reintentar"
+  },
+  "payment": {
+    "title": "Completa tu pago",
+    "subtitle": "Registra cómo pagaste. Nuestro equipo lo confirma y activa tu salón.",
+    "order": "Pedido n.º {{id}}",
+    "amountDue": "Importe a pagar",
+    "method": {
+      "label": "Método de pago",
+      "cash": "Efectivo",
+      "bank_transfer": "Transferencia bancaria",
+      "cliq": "CliQ"
+    },
+    "reference": "Referencia de la operación",
+    "referencePlaceholder": "Número de referencia de tu recibo",
+    "proof": "Comprobante de pago",
+    "proofHint": "JPG, PNG o PDF · hasta 5 MB",
+    "proofChoose": "Elegir archivo",
+    "proofRemove": "Quitar",
+    "notes": "Notas",
+    "notesPlaceholder": "Algo que deba saber nuestro equipo",
+    "optional": "Opcional",
+    "submit": "Enviar pago",
+    "errors": {
+      "needsProof": "Añade el número de referencia o el recibo para que podamos confirmarlo.",
+      "tooLarge": "Ese archivo supera los 5 MB.",
+      "badType": "Usa un archivo JPG, PNG o PDF.",
+      "conflict": "Este pedido ya no está pendiente de pago.",
+      "generic": "No pudimos registrar el pago. Inténtalo de nuevo."
+    },
+    "done": {
+      "title": "Pago registrado",
+      "body": "Nuestro equipo lo confirmará y activará tu salón. Te enviaremos un correo."
+    },
+    "backToPlans": "Volver a los planes",
+    "details": {
+      "title": "Dónde pagar",
+      "bank": "Banco",
+      "holder": "Titular",
+      "iban": "IBAN",
+      "account": "Número de cuenta",
+      "swift": "SWIFT",
+      "alias": "Nombre CliQ",
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "none": "Pide los datos a nuestro equipo antes de transferir."
+    }
+  },
+  "forgot": {
+    "title": "¿Olvidaste tu contraseña?",
+    "subtitle": "Introduce tu correo y te enviaremos un enlace.",
+    "submit": "Enviar enlace",
+    "back": "Volver al inicio de sesión",
+    "sentTitle": "Revisa tu correo",
+    "sentBody": "Si {{email}} tiene una cuenta, el enlace va en camino.",
+    "sentHint": "El enlace es válido {{minutes}} minutos y funciona una vez.",
+    "throttled": "Demasiadas solicitudes. Espera un minuto.",
+    "generic": "Algo salió mal. Inténtalo de nuevo."
+  },
+  "reset": {
+    "title": "Elige una contraseña nueva",
+    "subtitle": "Establece una contraseña nueva para {{email}}.",
+    "password": "Nueva contraseña",
+    "passwordPlaceholder": "Elige una contraseña segura",
+    "confirm": "Confirmar contraseña",
+    "confirmPlaceholder": "Escríbela otra vez",
+    "submit": "Guardar contraseña",
+    "doneTitle": "Contraseña cambiada",
+    "doneBody": "Ya puedes iniciar sesión con tu nueva contraseña.",
+    "invalidTitle": "Este enlace no es válido",
+    "invalidBody": "Los enlaces caducan y funcionan una sola vez. Pide uno nuevo.",
+    "requestNew": "Pedir un enlace nuevo",
+    "errors": {
+      "invalid": "Este enlace no es válido o ha caducado.",
+      "mismatch": "Las dos contraseñas no coinciden.",
+      "throttled": "Demasiados intentos. Espera un minuto.",
+      "generic": "No pudimos cambiar la contraseña. Inténtalo de nuevo."
+    }
+  },
+  "journey": {
+    "title": "Tu salón",
+    "enter": "Entrar a mi salón",
+    "refresh": "Actualizar",
+    "entering": "Abriendo tu salón…",
+    "enterFailed": "No pudimos abrir tu salón. Inténtalo en un momento.",
+    "plan": "Plan",
+    "amount": "Importe",
+    "order": "Pedido",
+    "method": "Método de pago",
+    "stage": {
+      "choose_plan": {
+        "title": "Elige un plan",
+        "body": "Elige el plan que encaja con tu salón para empezar.",
+        "action": "Ver los planes"
+      },
+      "quote_pending": {
+        "title": "Tenemos tu solicitud",
+        "body": "Nuestro equipo la está presupuestando y te escribirá por correo.",
+        "action": "Ver los planes"
+      },
+      "awaiting_payment": {
+        "title": "Falta el pago",
+        "body": "Tu pedido espera el pago. Registra cómo pagaste y lo confirmaremos.",
+        "action": "Completar el pago"
+      },
+      "payment_review": {
+        "title": "Revisando tu pago",
+        "body": "Lo recibimos y nuestro equipo lo está confirmando. Te enviaremos un correo.",
+        "action": ""
+      },
+      "payment_rejected": {
+        "title": "Pago no confirmado",
+        "body": "Nuestro equipo no pudo confirmarlo. Regístralo de nuevo con la referencia o el recibo.",
+        "action": "Reintentar"
+      },
+      "awaiting_activation": {
+        "title": "Pago confirmado",
+        "body": "Estamos preparando tu enlace de activación. Llegará por correo enseguida.",
+        "action": ""
+      },
+      "activation_sent": {
+        "title": "Enlace de activación enviado",
+        "body": "Abre el enlace que te enviamos para terminar de preparar tu salón.",
+        "action": ""
+      },
+      "activating": {
+        "title": "Preparando tu salón",
+        "body": "Tarda un minuto. La página se actualiza sola.",
+        "action": ""
+      },
+      "activation_failed": {
+        "title": "La preparación no terminó",
+        "body": "Algo falló al crear tu salón. Nuestro equipo ha sido avisado.",
+        "action": ""
+      },
+      "ready": {
+        "title": "Tu salón está listo",
+        "body": "Todo está preparado. Abre tu salón para empezar.",
+        "action": ""
+      }
+    }
+  }
+}

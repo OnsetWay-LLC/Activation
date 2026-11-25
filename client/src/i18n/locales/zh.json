@@ -1,0 +1,266 @@
+{
+  "brand": {
+    "name": "ONSET WAY",
+    "tagline": "沙龙体验"
+  },
+  "common": {
+    "language": "语言",
+    "theme": {
+      "toDark": "切换到深色模式",
+      "toLight": "切换到浅色模式"
+    },
+    "changeLanguage": "更改语言",
+    "showPassword": "显示密码",
+    "hidePassword": "隐藏密码",
+    "audience": "沙龙店主"
+  },
+  "login": {
+    "title": "欢迎回来",
+    "subtitle": "登录以管理您的沙龙。",
+    "email": "电子邮箱",
+    "emailPlaceholder": "you@example.com",
+    "password": "密码",
+    "passwordPlaceholder": "请输入密码",
+    "remember": "保持登录状态",
+    "submit": "登录",
+    "noAccount": "第一次使用 Onset Way？",
+    "createAccount": "创建账户",
+    "errors": {
+      "invalid": "邮箱与密码不匹配。",
+      "unverified": "请先验证您的邮箱，验证链接已发送至您的收件箱。",
+      "throttled": "尝试次数过多，请稍等一分钟后重试。",
+      "generic": "无法登录，请重试。"
+    },
+    "forgot": "忘记密码？"
+  },
+  "register": {
+    "title": "创建账户",
+    "subtitle": "请填写您与沙龙的信息。",
+    "sections": {
+      "you": "您的信息",
+      "salon": "您的沙龙",
+      "security": "密码"
+    },
+    "name": "您的姓名",
+    "namePlaceholder": "姓名",
+    "salonName": "沙龙名称",
+    "salonNamePlaceholder": "顾客熟知的名称",
+    "address": "地址",
+    "addressPlaceholder": "街道、区域、城市",
+    "email": "电子邮箱",
+    "emailPlaceholder": "you@example.com",
+    "phone": "电话",
+    "phonePlaceholder": "含国家区号",
+    "password": "密码",
+    "passwordPlaceholder": "请设置一个高强度密码",
+    "passwordConfirm": "确认密码",
+    "passwordConfirmPlaceholder": "请再输入一次",
+    "submit": "创建账户",
+    "haveAccount": "已经注册？",
+    "signIn": "登录",
+    "success": {
+      "title": "请查收邮件",
+      "body": "我们已向 {{email}} 发送确认链接，打开即可激活账户。",
+      "hint": "链接 24 小时内有效。若未收到，请查看垃圾邮件文件夹。",
+      "backToLogin": "返回登录"
+    },
+    "errors": {
+      "emailTaken": "该邮箱已注册。",
+      "mismatch": "两次输入的密码不一致。",
+      "throttled": "尝试次数过多，请稍等一分钟后重试。",
+      "generic": "无法创建账户，请重试。"
+    }
+  },
+  "password": {
+    "length": "至少 8 个字符",
+    "case": "包含大小写字母",
+    "number": "包含数字",
+    "symbol": "包含符号"
+  },
+  "validation": {
+    "required": "此项为必填。",
+    "email": "请输入有效的电子邮箱。",
+    "passwordWeak": "密码未满足全部要求。"
+  },
+  "home": {
+    "signOut": "退出登录"
+  },
+  "plans": {
+    "title": "选择您的方案",
+    "subtitle": "选择适合您沙龙的方案。",
+    "period": {
+      "monthly": "按月",
+      "quarterly": "按季",
+      "yearly": "按年"
+    },
+    "per": {
+      "monthly": "每月",
+      "quarterly": "每季度",
+      "yearly": "每年"
+    },
+    "perMonth": "{{amount}} / 月",
+    "saves": "省 {{amount}}",
+    "users": "用户",
+    "branches": "门店",
+    "each": "每个 {{amount}}",
+    "custom": "定制规模",
+    "choose": "选择此方案",
+    "requestQuote": "申请报价",
+    "quote": {
+      "users": "所需用户数",
+      "branches": "所需门店数",
+      "submit": "发送申请",
+      "cancel": "取消",
+      "warehouses": "需要的额外仓库",
+      "warehousesHint": "每家沙龙免费包含一个仓库。如足够请留空。"
+    },
+    "done": {
+      "quoteTitle": "申请已发送",
+      "quoteBody": "我们的团队会审核并通过邮件回复您。",
+      "back": "返回方案"
+    },
+    "empty": "目前没有可用方案。",
+    "error": "无法加载方案。",
+    "retry": "重试"
+  },
+  "payment": {
+    "title": "完成付款",
+    "subtitle": "记录您的付款方式。我们的团队确认后会激活您的沙龙。",
+    "order": "订单 #{{id}}",
+    "amountDue": "应付金额",
+    "method": {
+      "label": "付款方式",
+      "cash": "现金",
+      "bank_transfer": "银行转账",
+      "cliq": "CliQ"
+    },
+    "reference": "交易参考号",
+    "referencePlaceholder": "收据上的参考编号",
+    "proof": "付款凭证",
+    "proofHint": "JPG、PNG 或 PDF · 最大 5 MB",
+    "proofChoose": "选择文件",
+    "proofRemove": "移除",
+    "notes": "备注",
+    "notesPlaceholder": "需要我们团队知晓的信息",
+    "optional": "选填",
+    "submit": "提交付款",
+    "errors": {
+      "needsProof": "请填写参考号或上传收据，以便我们确认。",
+      "tooLarge": "该文件超过 5 MB。",
+      "badType": "请使用 JPG、PNG 或 PDF 文件。",
+      "conflict": "该订单已不再等待付款。",
+      "generic": "无法记录付款，请重试。"
+    },
+    "done": {
+      "title": "付款已记录",
+      "body": "我们的团队会确认并激活您的沙龙，并通过邮件通知您。"
+    },
+    "backToPlans": "返回方案",
+    "details": {
+      "title": "付款方式",
+      "bank": "银行",
+      "holder": "账户名",
+      "iban": "IBAN",
+      "account": "账号",
+      "swift": "SWIFT",
+      "alias": "CliQ 名称",
+      "copy": "复制",
+      "copied": "已复制",
+      "none": "转账前请向我们的团队索取账户信息。"
+    }
+  },
+  "forgot": {
+    "title": "忘记密码？",
+    "subtitle": "输入您的邮箱，我们会发送重置链接。",
+    "submit": "发送链接",
+    "back": "返回登录",
+    "sentTitle": "请查收邮件",
+    "sentBody": "若 {{email}} 已注册，重置链接正在发送。",
+    "sentHint": "链接 {{minutes}} 分钟内有效，仅可使用一次。",
+    "throttled": "请求过于频繁，请稍等一分钟。",
+    "generic": "出了点问题，请重试。"
+  },
+  "reset": {
+    "title": "设置新密码",
+    "subtitle": "为 {{email}} 设置新密码。",
+    "password": "新密码",
+    "passwordPlaceholder": "请设置一个高强度密码",
+    "confirm": "确认密码",
+    "confirmPlaceholder": "请再输入一次",
+    "submit": "保存新密码",
+    "doneTitle": "密码已更改",
+    "doneBody": "现在可以使用新密码登录了。",
+    "invalidTitle": "此链接无效",
+    "invalidBody": "重置链接会过期且仅能使用一次，请重新申请。",
+    "requestNew": "申请新链接",
+    "errors": {
+      "invalid": "此重置链接无效或已过期。",
+      "mismatch": "两次输入的密码不一致。",
+      "throttled": "尝试次数过多，请稍等一分钟。",
+      "generic": "无法更改密码，请重试。"
+    }
+  },
+  "journey": {
+    "title": "您的沙龙",
+    "enter": "进入我的沙龙",
+    "refresh": "刷新",
+    "entering": "正在打开您的沙龙…",
+    "enterFailed": "无法打开您的沙龙，请稍后再试。",
+    "plan": "方案",
+    "amount": "金额",
+    "order": "订单",
+    "method": "付款方式",
+    "stage": {
+      "choose_plan": {
+        "title": "选择方案",
+        "body": "选择适合您沙龙的方案即可开始。",
+        "action": "查看方案"
+      },
+      "quote_pending": {
+        "title": "已收到您的申请",
+        "body": "我们的团队正在报价，并会通过邮件回复您。",
+        "action": "查看方案"
+      },
+      "awaiting_payment": {
+        "title": "待付款",
+        "body": "您的订单正在等待付款。记录付款方式后我们会确认。",
+        "action": "完成付款"
+      },
+      "payment_review": {
+        "title": "正在核对付款",
+        "body": "我们已收到，团队正在确认，会通过邮件通知您。",
+        "action": ""
+      },
+      "payment_rejected": {
+        "title": "付款未确认",
+        "body": "团队无法确认此付款。请附上参考号或收据重新记录。",
+        "action": "重试"
+      },
+      "awaiting_activation": {
+        "title": "付款已确认",
+        "body": "我们正在准备激活链接，稍后会通过邮件发送。",
+        "action": ""
+      },
+      "activation_sent": {
+        "title": "激活链接已发送",
+        "body": "请打开邮件中的链接以完成沙龙设置。",
+        "action": ""
+      },
+      "activating": {
+        "title": "正在设置您的沙龙",
+        "body": "大约需要一分钟，页面会自动更新。",
+        "action": ""
+      },
+      "activation_failed": {
+        "title": "设置未完成",
+        "body": "创建沙龙时出现问题，我们的团队已收到通知。",
+        "action": ""
+      },
+      "ready": {
+        "title": "您的沙龙已就绪",
+        "body": "一切准备就绪，打开沙龙即可开始。",
+        "action": ""
+      }
+    }
+  }
+}

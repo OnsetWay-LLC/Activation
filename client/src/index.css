@@ -1,0 +1,580 @@
+@import 'tailwindcss';
+
+/*
+|--------------------------------------------------------------------------
+| Northwell
+|--------------------------------------------------------------------------
+|
+| خط توقيعي للشعار النصي فقط — مش للنصوص العامة. الخطوط السكربت
+| بتصير صعبة القراءة بأحجام صغيرة أو فقرات طويلة.
+|
+| font-display: swap عشان النص يبين بالخط البديل فوراً بدل ما يختفي
+| لحد ما ينزل الملف (400KB لكل وزن).
+|
+*/
+
+@font-face {
+  font-family: 'Northwell';
+  src: url('/fonts/Northwell.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Northwell Alt';
+  src: url('/fonts/Northwell-Alt.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Northwell Swash';
+  src: url('/fonts/Northwell-Swash.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Velora Design Tokens
+|--------------------------------------------------------------------------
+|
+| Tailwind 4 بيقرأ الإعداد من CSS مش من ملف JS. كل توكن هون بيولّد
+| utilities تلقائياً — مثلاً --color-sand بيعطي bg-sand و text-sand.
+|
+| الألوان من لوحة Velora حرفياً.
+|
+*/
+
+@theme {
+  /*
+  |------------------------------------------------------------------
+  | لوحة واحدة للتطبيق كله
+  |------------------------------------------------------------------
+  |
+  | كانت لوحتان: واحدة لشاشات المصادقة (كريمية دافئة) وواحدة للوحة
+  | الداخلية (ivory أبرد). توحّدت على لوحة المصادقة — يعني القيم تحت
+  | هي نفسها اللي في شاشة الدخول.
+  |
+  | الأسماء القديمة (ivory · sand · charcoal · line · muted) محفوظة
+  | كما هي عشان ما ينكسر أي مكوّن مكتوب، بس قيمها صارت الدافئة.
+  |
+  */
+
+  --color-ivory: #ebe4d8; /* = cream — أرضية الصفحة */
+  --color-sand: #ded4c3;
+  --color-sand-50: #f4efe6; /* = cream-field */
+  --color-taupe: #bfae9d;
+  --color-soft-gray: #d2c9b9;
+  --color-charcoal: #1f1b16; /* = ink */
+
+  --color-line: #d5cab6; /* = cream-line */
+
+  /*
+  |------------------------------------------------------------------
+  | ألوان النص الثانوي
+  |------------------------------------------------------------------
+  |
+  | مغمّقة عن لوحة Velora الأصلية. اللوحة مصمّمة لصور ومساحات كبيرة،
+  | مش لنص 11px بخط Lora الرفيع — والنتيجة كانت نص بالكاد بينقرأ.
+  |
+  | النسب مقاسة على الأبيض (البطاقات) وعلى ivory (أرضية الصفحة):
+  |
+  |   muted    #6a6052 → #544a3c    6.2:1 → 8.7:1 أبيض · 4.9 → 6.9 ivory
+  |   greige   #938878 → #7a7062    3.5:1 → 5.7:1 أبيض · 2.8 → 4.5 ivory
+  |
+  | greige القديمة كانت **تحت** حد AA (4.5:1)، وهي بالذات المستعملة
+  | في التلميحات والنصوص المساعدة — يعني أكثر الأماكن اللي المستخدم
+  | محتاج يقرأها لأول مرة.
+  |
+  */
+
+  --color-muted: #544a3c; /* = ink-soft — نص ثانوي وتسميات الحقول */
+  --color-greige: #7a7062; /* تلميحات ونصوص مساعدة */
+
+  /*
+  | النائب وحده ضل فاتح عن قصد: وظيفته يبيّن إنه مثال مش قيمة
+  | مكتوبة. لو غمّقناه زي الباقي بيصير الحقل يبان معبّى.
+  */
+  --color-placeholder: #9b8f7d;
+
+  /*
+  | حالات — مشتقة من نفس العائلة الترابية عشان ما تكسر الهوية،
+  | ومغمّقة لنفس السبب اللي فوق. هاي الألوان بتنستعمل كنص داخل
+  | شارات صغيرة (bg-success/12 + text-success)، مش كخلفيات:
+  |
+  |   success  #6b7f6e → #566b59    4.3:1 → 5.8:1
+  |   warning  #b08a4f → #8a6a33    3.2:1 → 5.0:1   ← كانت راسبة
+  |   danger   #a35b4f                    5.0:1     ← ناجحة، تركناها
+  |
+  | نفس المتغيّرات بتغذّي شرائح الرسوم في لوحة الإحصائيات، والتغميق
+  | بيفيدها كمان.
+  */
+  --color-success: #566b59;
+  --color-warning: #8a6a33;
+  --color-danger: #a35b4f;
+
+  /* أسماء بديلة — نفس قيم ivory / sand-50 / line فوق */
+  --color-cream: #ebe4d8;
+  --color-cream-field: #f4efe6;
+  --color-cream-line: #d5cab6;
+  --color-mocha: #8f7561; /* الزر الأساسي */
+  --color-mocha-dark: #755e4c; /* حالة المرور */
+  --color-ink: #1f1b16; /* = charcoal */
+  --color-ink-soft: #544a3c; /* = muted */
+
+  /*
+  |------------------------------------------------------------------
+  | أسطح دلالية
+  |------------------------------------------------------------------
+  |
+  | كان في 46 موضع فيهم bg-surface حرفي. الأبيض الحرفي ما بينقلب مع
+  | الوضع الداكن، فصار اسم دلالي:
+  |
+  |   surface    البطاقات والنوافذ واللوحات
+  |   surface-2  الألواح الخافتة جوّا البطاقة (كانت sand-50)
+  |   page       أرضية الصفحة خلف اللوحة
+  |
+  | القيم في الوضع الفاتح نفس القديمة حرفياً، فما في أي فرق بصري.
+  */
+  --color-surface: #ffffff;
+  --color-surface-2: #f4efe6;
+  --color-page: #ebe4d8;
+
+  /* لمعة الزجاج على بطاقة الدخول — بتخفت في الداكن بدل ما تنقص */
+  --color-glass: #ffffff;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Lora', Georgia, serif;
+  --font-script: 'Northwell', 'Brush Script MT', cursive;
+
+  --radius-card: 14px;
+}
+
+:root {
+  color-scheme: light;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Dark mode
+|--------------------------------------------------------------------------
+|
+| Tailwind 4 بيولّد الـutilities كـ var(--color-x)، فإعادة تعريف
+| المتغيّر وحده بتقلب اللوحة كلها — ما في داعي لصنف dark: على كل
+| عنصر، ولا لتعديل أي ملف مكوّن.
+|
+| المحدِّد :root[data-theme='dark'] أقوى من :root تبع @theme، فبيغلب
+| عليه بلا !important.
+|
+| اللوحة الداكنة بنّية دافئة مش رمادية حيادية — الرمادي بيلغي هوية
+| Velora، والفرق بينهم إن الأول بيضل نفس المشروع في الليل والتاني
+| بيصير لوحة تانية.
+|
+| نِسَب التباين على السطح الداكن #1e1a16:
+|   charcoal #f1e9db  →  15.6:1
+|   muted    #c4b8a6  →   8.9:1
+|   greige   #9a8f7e  →   5.4:1
+|
+*/
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-page: #14110e;
+  --color-surface: #1e1a16;
+  --color-surface-2: #252018;
+
+  --color-ivory: #14110e; /* أرضية — نفس page */
+  --color-sand: #2e2820;
+  --color-sand-50: #252018;
+  --color-taupe: #5a5043;
+  --color-soft-gray: #322b22;
+
+  --color-line: #383026;
+  --color-cream: #14110e;
+  --color-cream-field: #252018;
+  --color-cream-line: #383026;
+
+  /* النص بينقلب: الفاتح صار الأساسي */
+  --color-charcoal: #f1e9db;
+  --color-ink: #f1e9db;
+  --color-muted: #c4b8a6;
+  --color-ink-soft: #c4b8a6;
+  --color-greige: #9a8f7e;
+  --color-placeholder: #6f6556;
+
+  /*
+    الموكا بتفتح في الداكن مش بتغمق — الزر لازم يطلع من الخلفية
+    لا يغرق فيها. و mocha-dark (حالة المرور) بتصير أفتح من الأساس
+    لنفس السبب: المرور لازم يزيد الحضور مش ينقصه.
+  */
+  --color-mocha: #a98a72;
+  --color-mocha-dark: #c0a184;
+
+  /* حالات مفتوحة عشان تقرأ على خلفية داكنة */
+  --color-success: #8fae93;
+  --color-warning: #d4a960;
+  --color-danger: #d98a7c;
+
+  --color-glass: #c4b8a6;
+}
+
+/*
+| انتقال ناعم بين الوضعين.
+|
+| بينضاف الصنف على <html> لحظة التبديل وبينشال بعد 320ms. ليش مش
+| دايم: transition عام على كل العناصر بيتداخل مع انتقالات المرور
+| والتركيز وبيخلّيها بطيئة وغريبة.
+*/
+.theme-switching,
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition:
+    background-color 320ms ease,
+    border-color 320ms ease,
+    color 320ms ease,
+    fill 320ms ease,
+    stroke 320ms ease,
+    box-shadow 320ms ease !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-switching,
+  .theme-switching *,
+  .theme-switching *::before,
+  .theme-switching *::after {
+    transition: none !important;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+
+  /*
+  | بلا -webkit-font-smoothing: antialiased — كان مفعّل وهو بيرفّع
+  | الحروف على macOS، عكس المطلوب بالضبط مع خط سيريف رفيع. على
+  | ويندوز ما إله أثر أصلاً.
+  */
+}
+
+/* الترويسات دايماً بخط العرض */
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Drifting Threads
+|--------------------------------------------------------------------------
+|
+| خيوط خلفية شاشات المصادقة. الحركة على transform و opacity بس — الاثنين
+| بينعالجوا على الـ GPU بلا إعادة تخطيط، فما بتكلّف إطارات.
+|
+| كل خيط بياخد مدة وتأخير مختلفين عشان ما يتزامنوا ويبان النمط مكرر.
+|
+*/
+
+@keyframes thread-drift-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scaleY(1);
+  }
+  50% {
+    transform: translate3d(-2.5%, -1.5%, 0) scaleY(1.06);
+  }
+}
+
+@keyframes thread-drift-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scaleY(1);
+  }
+  50% {
+    transform: translate3d(2%, 2%, 0) scaleY(0.94);
+  }
+}
+
+@keyframes thread-breathe {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+/*
+| احترام تفضيل تقليل الحركة إلزامي مش تحسين: الحركة المستمرة بتسبب
+| دوخة لأصحاب اضطراب الدهليز. الخيوط بتضل ظاهرة، بس ساكنة.
+*/
+@media (prefers-reduced-motion: reduce) {
+  [data-thread] {
+    animation: none !important;
+  }
+}
+
+/*
+|--------------------------------------------------------------------------
+| Auth Screen Motion
+|--------------------------------------------------------------------------
+|
+| ثلاث حركات: زحف بطيء جداً على صورة الخلفية، ودخول متدرّج لعناصر
+| البطاقة. كلها على transform و opacity — GPU بلا إعادة تخطيط.
+|
+*/
+
+/* زحف Ken Burns — 40 ثانية ذهاب وإياب، بطيء لدرجة ما بينتبهله بوعي */
+@keyframes bg-drift {
+  0%,
+  100% {
+    transform: scale(1.06) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.14) translate3d(-1.5%, -1%, 0);
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+[data-rise] {
+  opacity: 0;
+  animation: rise-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-bg-drift],
+  [data-rise],
+  [data-card-in] {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/*
+|--------------------------------------------------------------------------
+| Plans Screen Motion
+|--------------------------------------------------------------------------
+|
+| حركتان بس:
+|
+|   price-swap  السعر بيتبدّل لما تغيّر مدة الفوترة. بلا حركة بينط
+|               الرقم فجأة وما بتلاحظ إنه تغيّر أصلاً — الحركة هون
+|               وظيفتها تدلّ على التغيير، مش تزيين.
+|
+|   card-rise   دخول متدرّج لبطاقات الخطط. التأخير بينحسب من فهرس
+|               البطاقة في الـ JSX (--card-index).
+|
+*/
+
+@keyframes price-swap {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+[data-price] {
+  animation: price-swap 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+[data-card] {
+  opacity: 0;
+  animation: card-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: calc(var(--card-index, 0) * 55ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-price],
+  [data-card] {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/*
+|--------------------------------------------------------------------------
+| Shell motion
+|--------------------------------------------------------------------------
+|
+| دخول متدرّج للمحتوى عند كل تنقّل. المفتاح على <main> هو المسار،
+| فالعنصر بينركّب من جديد وبتشتغل الحركة — بلاها الصفحة بتتبدّل
+| فجأة وما بيبان إنه صار تنقّل.
+|
+| على transform و opacity فقط: الاثنان على الـGPU بلا إعادة تخطيط.
+|
+*/
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+[data-page] {
+  animation: page-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-page] {
+    animation: none !important;
+  }
+}
+
+/*
+|--------------------------------------------------------------------------
+| View transition — circular reveal
+|--------------------------------------------------------------------------
+|
+| الافتراضي في المتصفح تلاشي متقاطع بين اللقطة القديمة والجديدة.
+| منطفيه عشان نحرّك clip-path بأنفسنا (في ThemeProvider): الجديدة
+| بتنكشف كدائرة بتكبر من زر التبديل، والقديمة بتضل ثابتة تحتها.
+|
+| بلا z-index صريح الطبقتان بتتراكبا بترتيب غير مضمون، وبتظهر
+| وميضة بيضا في بداية الحركة.
+|
+*/
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 2;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Scripts and direction
+|--------------------------------------------------------------------------
+|
+| Lora و Playfair ما فيهم حروف عربية ولا صينية — المتصفح بيستبدلهم
+| بخط النظام الافتراضي، والنتيجة نص عربي بخط مختلف تماماً عن هوية
+| المشروع وبقياس غير متناسق.
+|
+| فمنبدّل عائلة الخط حسب lang على <html>. الخطوط بتتحمّل من Google
+| Fonts في index.html.
+|
+*/
+
+:root:lang(ar) {
+  --font-display: 'Noto Sans Arabic', 'Playfair Display', Georgia, serif;
+  --font-body: 'Noto Sans Arabic', 'Lora', Georgia, serif;
+}
+
+:root:lang(zh) {
+  --font-display: 'Noto Sans SC', 'Playfair Display', Georgia, serif;
+  --font-body: 'Noto Sans SC', 'Lora', Georgia, serif;
+}
+
+/*
+| العربي بيقرأ أكبر شوي من اللاتيني بنفس الحجم الاسمي — الحروف
+| المتصلة بتحتاج ارتفاع سطر أوسع وإلا بتلزق ببعض.
+*/
+:root:lang(ar) body {
+  line-height: 1.75;
+}
+
+/*
+| تباعد الحروف الواسع (tracking) بيكسر العربي: الحروف متصلة، وزيادة
+| المسافة بينها بتفصل الكلمة لأشكال مش مقروءة. منلغيه على كل عنصر
+| في الوضع العربي.
+*/
+:root:lang(ar) [class*='tracking-'] {
+  letter-spacing: 0 !important;
+}
+
+/*
+| الشعار النصي بيضل لاتيني في كل اللغات — هو اسم علامة مش نص
+| قابل للترجمة، فبيحتفظ بخطه وتباعده.
+*/
+.wordmark {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  letter-spacing: 0.3em !important;
+}
+
+/*
+| الصورة في شاشات الدخول بتتقلب أفقياً في RTL عشان مصدر الضوء يضل
+| على نفس جهة البطاقة — بلاها بتصير الإضاءة من ورا النص.
+*/
+[dir='rtl'] [data-bg-flip] {
+  transform: scaleX(-1);
+}
+
+/*
+|--------------------------------------------------------------------------
+| Mixed-direction text
+|--------------------------------------------------------------------------
+|
+| نصوص جايّة من قاعدة البيانات (اسم الخطة ووصفها) — الأدمن بيكتبها،
+| وممكن تكون بأي لغة بغض النظر عن لغة الواجهة.
+|
+| بلا هاد، وصف لاتيني جوّا صفحة عربية بتنزلق نقطته لأول السطر:
+| "Single-branch salons getting started." بتنقرا
+| ".Single-branch salons getting started"
+|
+| plaintext بيخلّي المتصفح يحدّد اتجاه كل فقرة من أول حرف قوي فيها
+| بدل ما ياخد اتجاه الصفحة. المحاذاة بتضل على جهة الصفحة (يمين في
+| العربي) لأن direction ما بيتغيّر — بس ترتيب الحروف بيصير صح.
+|
+| بديلها الوحيد إن الباك إند يخزّن لغة كل نص، وهاد تغيير مخطط لنص
+| زخرفي مش مبرر.
+|
+*/
+
+.bidi-auto {
+  unicode-bidi: plaintext;
+}

@@ -1,0 +1,266 @@
+{
+  "brand": {
+    "name": "ONSET WAY",
+    "tagline": "Salon-Erlebnis"
+  },
+  "common": {
+    "language": "Sprache",
+    "theme": {
+      "toDark": "Zum dunklen Modus wechseln",
+      "toLight": "Zum hellen Modus wechseln"
+    },
+    "changeLanguage": "Sprache ändern",
+    "showPassword": "Passwort anzeigen",
+    "hidePassword": "Passwort verbergen",
+    "audience": "Saloninhaber"
+  },
+  "login": {
+    "title": "Willkommen zurück",
+    "subtitle": "Melden Sie sich an, um Ihren Salon zu verwalten.",
+    "email": "E-Mail",
+    "emailPlaceholder": "sie@beispiel.de",
+    "password": "Passwort",
+    "passwordPlaceholder": "Passwort eingeben",
+    "remember": "Angemeldet bleiben",
+    "submit": "Anmelden",
+    "noAccount": "Neu bei Onset Way?",
+    "createAccount": "Konto erstellen",
+    "errors": {
+      "invalid": "E-Mail und Passwort stimmen nicht überein.",
+      "unverified": "Bestätigen Sie zuerst Ihre E-Mail-Adresse. Den Link finden Sie in Ihrem Postfach.",
+      "throttled": "Zu viele Versuche. Warten Sie eine Minute und versuchen Sie es erneut.",
+      "generic": "Anmeldung nicht möglich. Bitte versuchen Sie es erneut."
+    },
+    "forgot": "Passwort vergessen?"
+  },
+  "register": {
+    "title": "Konto erstellen",
+    "subtitle": "Erzählen Sie uns von sich und Ihrem Salon.",
+    "sections": {
+      "you": "Über Sie",
+      "salon": "Ihr Salon",
+      "security": "Passwort"
+    },
+    "name": "Ihr Name",
+    "namePlaceholder": "Vor- und Nachname",
+    "salonName": "Name des Salons",
+    "salonNamePlaceholder": "Der Name, den Ihre Kundschaft kennt",
+    "address": "Adresse",
+    "addressPlaceholder": "Straße, Bezirk, Stadt",
+    "email": "E-Mail",
+    "emailPlaceholder": "sie@beispiel.de",
+    "phone": "Telefon",
+    "phonePlaceholder": "Mit Ländervorwahl",
+    "password": "Passwort",
+    "passwordPlaceholder": "Wählen Sie ein starkes Passwort",
+    "passwordConfirm": "Passwort bestätigen",
+    "passwordConfirmPlaceholder": "Noch einmal eingeben",
+    "submit": "Konto erstellen",
+    "haveAccount": "Bereits registriert?",
+    "signIn": "Anmelden",
+    "success": {
+      "title": "Prüfen Sie Ihr Postfach",
+      "body": "Wir haben einen Bestätigungslink an {{email}} gesendet. Öffnen Sie ihn, um Ihr Konto zu aktivieren.",
+      "hint": "Der Link gilt 24 Stunden. Sehen Sie im Spam-Ordner nach, falls er nicht ankommt.",
+      "backToLogin": "Zurück zur Anmeldung"
+    },
+    "errors": {
+      "emailTaken": "Für diese E-Mail-Adresse besteht bereits ein Konto.",
+      "mismatch": "Die beiden Passwörter stimmen nicht überein.",
+      "throttled": "Zu viele Versuche. Warten Sie eine Minute und versuchen Sie es erneut.",
+      "generic": "Konto konnte nicht erstellt werden. Bitte versuchen Sie es erneut."
+    }
+  },
+  "password": {
+    "length": "Mindestens 8 Zeichen",
+    "case": "Groß- und Kleinbuchstaben",
+    "number": "Eine Ziffer",
+    "symbol": "Ein Sonderzeichen"
+  },
+  "validation": {
+    "required": "Dieses Feld ist erforderlich.",
+    "email": "Geben Sie eine gültige E-Mail-Adresse ein.",
+    "passwordWeak": "Ihr Passwort erfüllt nicht alle Anforderungen."
+  },
+  "home": {
+    "signOut": "Abmelden"
+  },
+  "plans": {
+    "title": "Wählen Sie Ihren Tarif",
+    "subtitle": "Wählen Sie, was zu Ihrem Salon passt.",
+    "period": {
+      "monthly": "Monatlich",
+      "quarterly": "Vierteljährlich",
+      "yearly": "Jährlich"
+    },
+    "per": {
+      "monthly": "pro Monat",
+      "quarterly": "pro Quartal",
+      "yearly": "pro Jahr"
+    },
+    "perMonth": "{{amount}} / Monat",
+    "saves": "spart {{amount}}",
+    "users": "Nutzer",
+    "branches": "Filialen",
+    "each": "je {{amount}}",
+    "custom": "Individuelle Größe",
+    "choose": "Diesen Tarif wählen",
+    "requestQuote": "Angebot anfordern",
+    "quote": {
+      "users": "Benötigte Nutzer",
+      "branches": "Benötigte Filialen",
+      "submit": "Anfrage senden",
+      "cancel": "Abbrechen",
+      "warehouses": "Zusätzlich benötigte Lager",
+      "warehousesHint": "Jeder Salon enthält ein Lager kostenlos. Leer lassen, wenn das genügt."
+    },
+    "done": {
+      "quoteTitle": "Anfrage gesendet",
+      "quoteBody": "Unser Team prüft sie und antwortet per E-Mail.",
+      "back": "Zurück zu den Tarifen"
+    },
+    "empty": "Derzeit sind keine Tarife verfügbar.",
+    "error": "Die Tarife konnten nicht geladen werden.",
+    "retry": "Erneut versuchen"
+  },
+  "payment": {
+    "title": "Zahlung abschließen",
+    "subtitle": "Halten Sie fest, wie Sie gezahlt haben. Unser Team bestätigt es und aktiviert Ihren Salon.",
+    "order": "Bestellung #{{id}}",
+    "amountDue": "Fälliger Betrag",
+    "method": {
+      "label": "Zahlungsart",
+      "cash": "Bar",
+      "bank_transfer": "Banküberweisung",
+      "cliq": "CliQ"
+    },
+    "reference": "Transaktionsreferenz",
+    "referencePlaceholder": "Referenznummer von Ihrem Beleg",
+    "proof": "Zahlungsnachweis",
+    "proofHint": "JPG, PNG oder PDF · bis 5 MB",
+    "proofChoose": "Datei wählen",
+    "proofRemove": "Entfernen",
+    "notes": "Notizen",
+    "notesPlaceholder": "Was unser Team wissen sollte",
+    "optional": "Optional",
+    "submit": "Zahlung senden",
+    "errors": {
+      "needsProof": "Geben Sie die Referenznummer oder den Beleg an, damit unser Team bestätigen kann.",
+      "tooLarge": "Diese Datei ist größer als 5 MB.",
+      "badType": "Verwenden Sie eine JPG-, PNG- oder PDF-Datei.",
+      "conflict": "Diese Bestellung wartet nicht mehr auf Zahlung.",
+      "generic": "Die Zahlung konnte nicht erfasst werden. Bitte erneut versuchen."
+    },
+    "done": {
+      "title": "Zahlung erfasst",
+      "body": "Unser Team bestätigt sie und aktiviert Ihren Salon. Sie erhalten eine E-Mail."
+    },
+    "backToPlans": "Zurück zu den Tarifen",
+    "details": {
+      "title": "Wohin zahlen",
+      "bank": "Bank",
+      "holder": "Kontoinhaber",
+      "iban": "IBAN",
+      "account": "Kontonummer",
+      "swift": "SWIFT",
+      "alias": "CliQ-Name",
+      "copy": "Kopieren",
+      "copied": "Kopiert",
+      "none": "Fragen Sie unser Team nach den Daten, bevor Sie überweisen."
+    }
+  },
+  "forgot": {
+    "title": "Passwort vergessen?",
+    "subtitle": "Geben Sie Ihre E-Mail ein und wir senden Ihnen einen Link.",
+    "submit": "Link senden",
+    "back": "Zurück zur Anmeldung",
+    "sentTitle": "Prüfen Sie Ihre E-Mail",
+    "sentBody": "Falls {{email}} ein Konto hat, ist der Link unterwegs.",
+    "sentHint": "Der Link gilt {{minutes}} Minuten und funktioniert einmal.",
+    "throttled": "Zu viele Anfragen. Warten Sie eine Minute.",
+    "generic": "Etwas ist schiefgelaufen. Bitte erneut versuchen."
+  },
+  "reset": {
+    "title": "Neues Passwort wählen",
+    "subtitle": "Legen Sie ein neues Passwort für {{email}} fest.",
+    "password": "Neues Passwort",
+    "passwordPlaceholder": "Wählen Sie ein starkes Passwort",
+    "confirm": "Passwort bestätigen",
+    "confirmPlaceholder": "Noch einmal eingeben",
+    "submit": "Passwort speichern",
+    "doneTitle": "Passwort geändert",
+    "doneBody": "Sie können sich jetzt mit dem neuen Passwort anmelden.",
+    "invalidTitle": "Dieser Link ist ungültig",
+    "invalidBody": "Links laufen ab und funktionieren nur einmal. Fordern Sie einen neuen an.",
+    "requestNew": "Neuen Link anfordern",
+    "errors": {
+      "invalid": "Dieser Link ist ungültig oder abgelaufen.",
+      "mismatch": "Die beiden Passwörter stimmen nicht überein.",
+      "throttled": "Zu viele Versuche. Warten Sie eine Minute.",
+      "generic": "Das Passwort konnte nicht geändert werden. Bitte erneut versuchen."
+    }
+  },
+  "journey": {
+    "title": "Ihr Salon",
+    "enter": "Salon öffnen",
+    "refresh": "Aktualisieren",
+    "entering": "Salon wird geöffnet …",
+    "enterFailed": "Ihr Salon konnte nicht geöffnet werden. Versuchen Sie es gleich erneut.",
+    "plan": "Tarif",
+    "amount": "Betrag",
+    "order": "Bestellung",
+    "method": "Zahlungsart",
+    "stage": {
+      "choose_plan": {
+        "title": "Tarif wählen",
+        "body": "Wählen Sie den passenden Tarif, um zu starten.",
+        "action": "Tarife ansehen"
+      },
+      "quote_pending": {
+        "title": "Ihr Angebot liegt uns vor",
+        "body": "Unser Team kalkuliert und meldet sich per E-Mail.",
+        "action": "Tarife ansehen"
+      },
+      "awaiting_payment": {
+        "title": "Zahlung ausstehend",
+        "body": "Ihre Bestellung wartet auf Zahlung. Halten Sie fest, wie Sie gezahlt haben.",
+        "action": "Zahlung abschließen"
+      },
+      "payment_review": {
+        "title": "Zahlung wird geprüft",
+        "body": "Wir haben sie erhalten und bestätigen sie. Sie erhalten eine E-Mail.",
+        "action": ""
+      },
+      "payment_rejected": {
+        "title": "Zahlung nicht bestätigt",
+        "body": "Unser Team konnte diese Zahlung nicht bestätigen. Erfassen Sie sie erneut mit Referenz oder Beleg.",
+        "action": "Erneut versuchen"
+      },
+      "awaiting_activation": {
+        "title": "Zahlung bestätigt",
+        "body": "Wir bereiten Ihren Aktivierungslink vor. Er kommt in Kürze per E-Mail.",
+        "action": ""
+      },
+      "activation_sent": {
+        "title": "Aktivierungslink gesendet",
+        "body": "Öffnen Sie den Link aus unserer E-Mail, um Ihren Salon fertigzustellen.",
+        "action": ""
+      },
+      "activating": {
+        "title": "Ihr Salon wird eingerichtet",
+        "body": "Das dauert eine Minute. Die Seite aktualisiert sich selbst.",
+        "action": ""
+      },
+      "activation_failed": {
+        "title": "Einrichtung unvollständig",
+        "body": "Beim Anlegen Ihres Salons ist etwas schiefgelaufen. Unser Team wurde informiert.",
+        "action": ""
+      },
+      "ready": {
+        "title": "Ihr Salon ist bereit",
+        "body": "Alles ist eingerichtet. Öffnen Sie Ihren Salon.",
+        "action": ""
+      }
+    }
+  }
+}
